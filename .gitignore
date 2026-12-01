@@ -1,0 +1,14 @@
+# Python / pytest
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Lua
+*.luac
+lua_modules/
+.luarocks/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
